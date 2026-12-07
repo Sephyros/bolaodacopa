@@ -37,7 +37,7 @@
     "typescript": "^4.6.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.12.9",
+    "@babel/core": "^7.29.17",
     "@types/country-list": "^2.1.1"
   },
   "overrides": {
